@@ -175,13 +175,13 @@ Image-Caption-Generator/
 │   └── README.md
 │
 ├── images/
-│   ├── sample-images.png
-│   ├── caption-length.png
-│   ├── top-words.png
-│   ├── model-architecture.png
-│   ├── training-loss.png
-│   ├── training-accuracy.png
-│   └── prediction-demo.png
+│   ├── sample-images.png.png
+│   ├── caption-length.png.png
+│   ├── top-words.png.png
+│   ├── model-architecture.png.png
+│   ├── training-loss.png.png
+│   ├── training-accuracy.png.png
+│   └── prediction-demo.png.png
 │
 ├── Image Caption Generator.ipynb
 ├── README.md
