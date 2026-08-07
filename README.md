@@ -44,12 +44,13 @@ A deep learning-based **Image Caption Generator** that automatically generates n
 
 ---
 
+
 ## 📸 Project Screenshots
 
 ### 🖼 Sample Images with Captions
 
 <p align="center">
-<img src="images/sample-images.png" width="900">
+<img src="images/sample-images.png.png" width="900">
 </p>
 
 ---
@@ -57,7 +58,7 @@ A deep learning-based **Image Caption Generator** that automatically generates n
 ### 📊 Caption Length Distribution
 
 <p align="center">
-<img src="images/caption-length.png" width="700">
+<img src="images/caption-length.png.png" width="700">
 </p>
 
 ---
@@ -65,7 +66,7 @@ A deep learning-based **Image Caption Generator** that automatically generates n
 ### 📚 Vocabulary Analysis
 
 <p align="center">
-<img src="images/top-words.png" width="700">
+<img src="images/top-words.png.png" width="700">
 </p>
 
 ---
@@ -73,7 +74,7 @@ A deep learning-based **Image Caption Generator** that automatically generates n
 ### 🏗️ Model Architecture
 
 <p align="center">
-<img src="images/model-architecture.png" width="650">
+<img src="images/model-architecture.png.png" width="650">
 </p>
 
 ---
@@ -82,16 +83,23 @@ A deep learning-based **Image Caption Generator** that automatically generates n
 
 | Training Loss | Training Accuracy |
 |---------------|-------------------|
-| <img src="images/training-loss.png" width="430"> | <img src="images/training-accuracy.png" width="430"> |
+| <img src="images/training-loss.png.png" width="430"> | <img src="images/training-accuracy.png.png" width="430"> |
 
 ---
 
-### 🖼 Generated Captions
+### 🚀 Training Progress
 
 <p align="center">
-<img src="images/prediction-demo.png" width="900">
+<img src="images/training-progress.png.png" width="650">
 </p>
 
+---
+
+### 🖼 Generated Caption Results
+
+<p align="center">
+<img src="images/prediction-demo.png.png" width="900">
+</p>
 ---
 
 ## 🛠️ Tech Stack
