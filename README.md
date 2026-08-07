@@ -213,8 +213,4 @@ Image-Caption-Generator/
 
 ---
 
-## 👨‍💻 Author
 
-**Tarun Kataria**
-
-If you found this project helpful, consider giving it a ⭐ on GitHub!
